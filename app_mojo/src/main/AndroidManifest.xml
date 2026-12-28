@@ -146,6 +146,6 @@
         <package android:name="git.artdeell.mojo.debug"/>
         <package android:name="git.artdeell.mojo.pub"/>
         <package android:name="git.mojo.natives"/>
-        <package android:name="MobileGlues_2.0.1.1.apk"/>
+        <package android:name="mobileGlues v2.0.1.1"/>
     </queries>
 </manifest>
